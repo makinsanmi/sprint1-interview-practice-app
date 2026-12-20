@@ -1,0 +1,66 @@
+Case: Build an Interview Practice App
+
+Prompts:
+Zero-shot prompt.
+""I am a petrophysicist. I anticipate to conduct an interview for a petrophysicist position. Build a single-page interview practice app for the position. Ask both technical, behavioral questions and interviwee ask questions at the end of the interview, set it up so the data I enter is saved and still there the next time I open it. I'm not a developer, so tell me where the file is saved and how to open it. If something breaks, I'll paste the error and you fix it. Implement using VS code editor and Python library called Streamlit.  Ask me any clarifying questions about the brief and spec, then build.""
+
+Few-short thought prompt.
+""I am a petrophysicist. I anticipate to conduct an interview for a petrophysicist position. [Job description - Provide technical support in the area of expertise throughout the Sales and Product and Service Delivery process.
+Assist as required with the development of technical job designs for PLs.
+Assist with identifying areas where new and cost effective techniques can be applied.
+Explore opportunities for value-added products and services.
+Consult with Design/Technical Engineer role as required to optimize the technical design.
+Assist in real-time incident response, recovery, and investigation as related to the area of expertise.
+Assist in evaluating technical viability and overall appraisal of tenders as related to the area of expertise.
+Remain current on new technologies.
+Maintain customer visibility through active participation in professional society activities and calls for papers.
+Understand the competition’s technical offering.
+Participate in external technical societies and communities.
+Contribute, write and review technical publications. ]Build a single-page interview practice app for the position. Ask both technical, behavioral questions and interviwee ask questions at the end of the interview, set it up so the data I enter is saved and still there the next time I open it. I'm not a developer, so tell me where the file is saved and how to open it. If something breaks, I'll paste the error and you fix it. Implement using VS code editor and Python library called Streamlit.  Ask me any clarifying questions about the brief and spec, then build.""
+
+
+“I am the interviewer. Role: [petrophysicist, senior, 15+ years]. Job description: [Provide technical support in the area of expertise throughout the Sales and Product and Service Delivery process.
+Assist as required with the development of technical job designs for PLs.
+Assist with identifying areas where new and cost effective techniques can be applied.
+Explore opportunities for value-added products and services.
+Consult with Design/Technical Engineer role as required to optimize the technical design.
+Assist in real-time incident response, recovery, and investigation as related to the area of expertise.
+Assist in evaluating technical viability and overall appraisal of tenders as related to the area of expertise.
+Remain current on new technologies.
+Maintain customer visibility through active participation in professional society activities and calls for papers.
+Understand the competition’s technical offering.
+Participate in external technical societies and communities.
+Contribute, write and review technical publications.]. Build a Streamlit app that (1) maps each JD responsibility to 2 questions with probes, (2) has a scored rubric, (3) scores only questions I actually ask, (4) is password-protected with encrypted storage, (5) runs from a double-click launcher on Windows. Implement the critiques solutions. Tune the app for temperature, max tokens, reasonong effort settings  and compare how it changes the ouput. Implement two structured JSON ouputs formats for the interview preparation. Assess the performance of the prompt via LLM-as-a-judge”
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Critique your solution from the usability, security, and prompt-engineering sides.
+
+Chain-of-thought prompt
+""  ""
+
+
+
+
+
+Upgrading the project
+

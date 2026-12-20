@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.env
+.streamlit/secrets.toml
+*.zip
+*.bak
+*.enc
+vault_guard.json
+access_lock.json
+my_answers.json
+interviewer_data.json
